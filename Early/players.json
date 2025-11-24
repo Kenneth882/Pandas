@@ -1,0 +1,30 @@
+[
+    {
+      "name": "LeBron James",
+      "team": "LAL",
+      "stats": {
+        "points": 25.4,
+        "rebounds": 7.8,
+        "assists": 8.1
+      }
+    },
+    {
+      "name": "Stephen Curry",
+      "team": "GSW",
+      "stats": {
+        "points": 28.3,
+        "rebounds": 4.1,
+        "assists": 6.5
+      }
+    },
+    {
+      "name": "Nikola Jokic",
+      "team": "DEN",
+      "stats": {
+        "points": 26.7,
+        "rebounds": 12.2,
+        "assists": 9.4
+      }
+    }
+  ]
+  
